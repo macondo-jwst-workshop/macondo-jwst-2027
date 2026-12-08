@@ -1,0 +1,20 @@
+name: macondo-jwst
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - astropy
+  - astroquery
+  - photutils
+  - specutils
+  - jupyterlab
+  - ipykernel
+  - tqdm
+  - pip
+# Optional: the official JWST calibration pipeline, needed only for the data-reduction tutorial.
+# It is large, so install it separately when needed:
+#   conda activate macondo-jwst && pip install jwst

@@ -1,0 +1,12 @@
+numpy
+scipy
+matplotlib
+pandas
+astropy
+astroquery
+photutils
+specutils
+jupyterlab
+ipykernel
+tqdm
+# jwst   # optional: JWST calibration pipeline (data-reduction tutorial only)
